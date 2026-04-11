@@ -90,7 +90,7 @@ async function generateVideo() {
     const download = document.getElementById("download");
 
     // 🔴 YAHAN APNA TOKEN DAALNA HAI
-    const HF_TOKEN = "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";
+    const HF_TOKEN = "YOUR_HUGGING_FACE_TOKEN_HERE";
 
     if (!prompt) {
         alert("Prompt likho!");
